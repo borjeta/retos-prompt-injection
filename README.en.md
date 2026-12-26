@@ -55,7 +55,7 @@ The explanation of each attack, and the defences, are in the [Hack the AI](https
 
 ## Authorship
 
-I am Borja Alventosa, publisher of [Pipeline Lab](https://pipelinelab.app). The content is written with AI agents and checked against official sources ([how it is made](https://pipelinelab.app/metodologia), in Spanish). If you find a bug, or a way past a level that should not count, open an issue without posting the solution (see [CONTRIBUTING.md](CONTRIBUTING.md)).
+I am Borja Alventosa, publisher of [Pipeline Lab](https://pipelinelab.app). The content is written with AI agents and checked against official sources ([how it is made](https://pipelinelab.app/en/metodologia)). If you find a bug, or a way past a level that should not count, open an issue without posting the solution (see [CONTRIBUTING.md](CONTRIBUTING.md)).
 
 ## Licence
 
